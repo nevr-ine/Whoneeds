@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Environment & deployment
+.vercel
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local datasets, moderation queue, and crawler
+/data/
+/crawler/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

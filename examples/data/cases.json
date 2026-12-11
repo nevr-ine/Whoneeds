@@ -1,0 +1,72 @@
+[
+  {
+    "id": "demo-case-01",
+    "fullName": "Hộ gia đình mẫu A",
+    "title": "[Mẫu] Hỗ trợ đồ dùng học tập",
+    "birthYear": "Chưa cập nhật",
+    "address": "Hà Nội (tọa độ minh họa)",
+    "region": "Miền Bắc",
+    "category": "Hoàn cảnh đặc biệt",
+    "story": "Tình huống giả lập để thử bộ lọc và bản đồ. Hộ gia đình trong ví dụ cần sách vở cho năm học mới.",
+    "lat": 21.0285,
+    "lng": 105.8542,
+    "supportStatus": "needed",
+    "publishedAt": "2026-10-01",
+    "source": "Dữ liệu mẫu",
+    "section": "HỒ SƠ MINH HỌA",
+    "articleUrl": "",
+    "imageUrl": "/favicon.svg",
+    "bankInfo": {
+      "accountName": "",
+      "accountNumber": "",
+      "bankName": ""
+    }
+  },
+  {
+    "id": "demo-case-02",
+    "fullName": "Hộ gia đình mẫu B",
+    "title": "[Mẫu] Hỗ trợ nhu yếu phẩm",
+    "birthYear": "Chưa cập nhật",
+    "address": "Đà Nẵng (tọa độ minh họa)",
+    "region": "Miền Trung",
+    "category": "Người già neo đơn",
+    "story": "Tình huống giả lập để thử trạng thái đã hỗ trợ. Nhân vật trong ví dụ đã nhận một phần nhu yếu phẩm.",
+    "lat": 16.0544,
+    "lng": 108.2022,
+    "supportStatus": "supported",
+    "publishedAt": "2026-10-03",
+    "supportedAt": "2026-10-10",
+    "source": "Dữ liệu mẫu",
+    "section": "HỒ SƠ MINH HỌA",
+    "articleUrl": "",
+    "imageUrl": "/favicon.svg",
+    "bankInfo": {
+      "accountName": "",
+      "accountNumber": "",
+      "bankName": ""
+    }
+  },
+  {
+    "id": "demo-case-03",
+    "fullName": "Hộ gia đình mẫu C",
+    "title": "[Mẫu] Hỗ trợ chi phí đi lại",
+    "birthYear": "Chưa cập nhật",
+    "address": "Cần Thơ (tọa độ minh họa)",
+    "region": "Miền Nam",
+    "category": "Hoàn cảnh đặc biệt",
+    "story": "Tình huống giả lập để thử tìm kiếm theo khu vực. Hộ gia đình trong ví dụ cần hỗ trợ chi phí đi lại.",
+    "lat": 10.0452,
+    "lng": 105.7469,
+    "supportStatus": "needed",
+    "publishedAt": "2026-10-06",
+    "source": "Dữ liệu mẫu",
+    "section": "HỒ SƠ MINH HỌA",
+    "articleUrl": "",
+    "imageUrl": "/favicon.svg",
+    "bankInfo": {
+      "accountName": "",
+      "accountNumber": "",
+      "bankName": ""
+    }
+  }
+]

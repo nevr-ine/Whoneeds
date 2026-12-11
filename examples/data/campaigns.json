@@ -1,0 +1,28 @@
+[
+  {
+    "id": "demo-campaign-01",
+    "title": "[Mẫu] Tủ sách cộng đồng",
+    "organizer": "Nhóm tình nguyện minh họa",
+    "region": "Toàn quốc",
+    "category": "Giáo dục",
+    "raised": 3000000,
+    "goal": 10000000,
+    "supporters": 15,
+    "articleUrl": "",
+    "description": "Chiến dịch giả lập để thử thanh tiến độ gây quỹ. Số liệu dùng để minh họa.",
+    "imageUrl": "/favicon.svg"
+  },
+  {
+    "id": "demo-campaign-02",
+    "title": "[Mẫu] Nhu yếu phẩm cuối tuần",
+    "organizer": "Nhóm tình nguyện minh họa",
+    "region": "Miền Trung",
+    "category": "Cộng đồng",
+    "raised": 1500000,
+    "goal": 5000000,
+    "supporters": 8,
+    "articleUrl": "",
+    "description": "Chiến dịch giả lập để thử lọc theo khu vực. Số liệu dùng để minh họa.",
+    "imageUrl": "/favicon.svg"
+  }
+]

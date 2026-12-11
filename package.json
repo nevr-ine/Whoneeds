@@ -1,0 +1,20 @@
+{
+  "name": "whoneed",
+  "version": "1.0.0",
+  "description": "WHoneed - Bản đồ kết nối và hỗ trợ các hoàn cảnh khó khăn từ báo chí chính thống",
+  "license": "MIT",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "crawl": "python crawler/crawl_cases.py",
+    "crawl:dantri": "python crawler/crawl_dantri_fast.py",
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "pg": "^8.23.1"
+  }
+}
