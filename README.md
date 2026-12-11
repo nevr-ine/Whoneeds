@@ -10,6 +10,16 @@
 
 ---
 
+## Giao diện minh họa
+
+> *Hình ảnh minh họa giao diện thực tế (khuôn mặt nhân vật và tọa độ GPS cá nhân đã được làm mờ để bảo vệ quyền riêng tư; nội dung bài viết thuộc bản quyền của các cơ quan báo chí và quỹ gốc).*
+
+| Bản đồ hoàn cảnh & Chi tiết | Chiến dịch ủng hộ cộng đồng |
+| --- | --- |
+| ![Bản đồ hoàn cảnh](docs/screenshots/map-view.jpg) | ![Chiến dịch cộng đồng](docs/screenshots/campaigns-view.jpg) |
+
+---
+
 ## Tính năng chính
 
 - **Bản đồ tương tác (MapLibre GL):** Hiển thị vị trí các hoàn cảnh theo vùng miền, lọc theo danh mục, trạng thái hỗ trợ, thời gian hoặc khoảng cách gần bạn nhất.
